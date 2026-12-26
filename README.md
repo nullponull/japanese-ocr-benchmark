@@ -72,7 +72,7 @@
 
 ## English
 
-Character error rates of 12 free OCR tools and vision-language models on the same 36 images of Japanese text: 12 horizontal, 12 vertical and 12 scan-like pages (4,314 reference characters per condition, two runs each). The repository contains the images, the reference text, the raw output of every tool and the scoring script, so you can score your own OCR on the same pages.
+Character error rates of 12 free OCR tools and vision-language models on the same 36 images of Japanese text: 12 horizontal, 12 vertical and 12 scan-like pages (4,314 reference characters per condition; two runs, one for Mistral Small 3.2). The repository contains the images, the reference text, the raw output of every tool and the scoring script, so you can score your own OCR on the same pages.
 
 - The three conditions share the same text, so a gap between the columns shows the effect of layout and degradation.
 - NDLOCR-Lite (National Diet Library, runs on CPU) was the only tool below 2% in all three conditions without processing errors.
