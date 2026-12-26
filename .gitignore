@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+summary.json
+!results/summary.json
+failures.json
+!results/failures.json

@@ -1,0 +1,159 @@
+{
+ "engine": "ndlocr",
+ "n_images": 36,
+ "seconds": {
+  "chumon_a_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "chumon_a_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "chumon_a_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "chumon_b_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "chumon_b_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "chumon_b_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "kokoro_a_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "kokoro_a_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "kokoro_a_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "kokoro_b_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "kokoro_b_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "kokoro_b_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "merosu_a_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "merosu_a_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "merosu_a_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "merosu_b_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "merosu_b_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "merosu_b_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "rashomon_a_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "rashomon_a_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "rashomon_a_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "rashomon_b_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "rashomon_b_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "rashomon_b_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "sangetsuki_a_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "sangetsuki_a_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "sangetsuki_a_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "sangetsuki_b_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "sangetsuki_b_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "sangetsuki_b_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "takasebune_a_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "takasebune_a_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "takasebune_a_v": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "takasebune_b_h": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "takasebune_b_s": [
+   5.002805670102437,
+   4.662334322929382
+  ],
+  "takasebune_b_v": [
+   5.002805670102437,
+   4.662334322929382
+  ]
+ },
+ "batch_total_seconds": [
+  180.10100412368774,
+  167.84403562545776
+ ],
+ "ndlocr_lite": "df90b226e6f568bf0df32f12b935118d6cb74329",
+ "log_tail": [
+  "ation time (Detection + Recognition): 3.296006917953491\nTotal calculation time (Detection + Recognition): 3.9922666549682617\nTotal calculation time (Detection + Recognition): 4.092026710510254\nTotal calculation time (Detection + Recognition): 3.007488250732422\nTotal calculation time (Detection + Recognition): 4.405619382858276\nTotal calculation time (Detection + Recognition): 4.90381932258606\nTotal calculation time (Detection + Recognition): 4.108282089233398\nTotal calculation time (Detection + Recognition): 4.890975713729858\nTotal calculation time (Detection + Recognition): 5.510267019271851\n",
+  "on time (Detection + Recognition): 2.9912710189819336\nTotal calculation time (Detection + Recognition): 4.4041759967803955\nTotal calculation time (Detection + Recognition): 4.291508436203003\nTotal calculation time (Detection + Recognition): 3.0024051666259766\nTotal calculation time (Detection + Recognition): 4.491573333740234\nTotal calculation time (Detection + Recognition): 4.499751091003418\nTotal calculation time (Detection + Recognition): 2.894371747970581\nTotal calculation time (Detection + Recognition): 4.602930545806885\nTotal calculation time (Detection + Recognition): 5.099735498428345\n"
+ ]
+}
