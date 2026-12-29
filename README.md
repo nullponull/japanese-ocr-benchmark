@@ -40,11 +40,14 @@
 | `out/run1/`, `out/run2/` | 各ツールの出力（1 画像 1 ファイル） |
 | `results/summary.json` | 条件と回ごとの置換・脱落・挿入の数と誤り率 |
 | `results/failures.json`, `results/meta*.json` | 空の出力の数、版、処理時間 |
-| `scripts/` | 画像の作成、OCR の実行、採点 |
+| `results/recheck_2026-12-29.json` | `data/` の画像で読ませ直した結果と、画像のハッシュ |
+| `scripts/` | 画像の作成、OCR の実行、採点、画像をずらす確認 |
 
 文章は青空文庫の 6 作品（山月記・高瀬舟・走れメロス・どんぐりと山猫・こころ・羅生門）から 2 か所ずつ取りました。字は Noto Sans JP（横書き）と Noto Serif JP（縦書き）の 24px です。スキャン風は、縦書きの画像を 0.8 度傾け、ぼかしとざらつきを加え、紙の色を重ねて JPEG にしました。
 
-`data/` の画像は、2026-12-27 に `scripts/make_images.py` で作り直した物です。文章・組み方・乱数の種は 2026年11月の測定と同じで、`out/` は 11 月の測定の出力です。
+`data/` の画像は、2026-12-27 に `scripts/make_images.py` で作り直した物です。文章・組み方・乱数の種は 2026年11月の測定と同じで、`out/` は 11 月の測定の出力です。11 月の画像ファイルは残していなかったので、2026-12-29 に、CPU で動く 4 種（Tesseract・EasyOCR・PaddleOCR・NDLOCR-Lite）に `data/` の画像を読ませ直しました。PaddleOCR の並べ直し版を含む出力 360 件は、すべて 11 月と同じでした。
+
+この比べ方で画像の違いに気づけるかも確かめました。縦書きの列を 1〜2 px ずつ動かした画像（`scripts/shift_test.py`）では、12 枚のうち EasyOCR は 12 枚、Tesseract は 6 枚で出力が変わります。画像対応の言語モデルの出力は 11 月の物です。版と件数は `results/recheck_2026-12-29.json` にあります。
 
 ## 自分の OCR を測る
 
@@ -82,6 +85,8 @@ Character error rates of 12 free OCR tools and vision-language models on the sam
 To score your own tool, save its output as `out/run1/<name>/<image id>.txt` (and `out/run2/...`) and run `python3 scripts/score.py .`. Both sides are NFKC-normalised and stripped of whitespace before the edit distance is counted.
 
 Text: six public-domain works from Aozora Bunko. The images in `data/` were rendered again on 2026-12-27 with `scripts/make_images.py` (same text, layout and random seed); `out/` holds the output of the November 2026 measurement.
+
+The November image files were not kept, so on 2026-12-29 we ran the four CPU tools (Tesseract, EasyOCR, PaddleOCR, NDLOCR-Lite) again on the images in `data/`. All 360 output files, including the re-sorted PaddleOCR variant, are byte-identical to the November ones. The comparison does react to small differences: moving each text column of the 12 vertical pages by 1–2 px (`scripts/shift_test.py`) changes the EasyOCR output on 12 pages and the Tesseract output on 6. The vision-language models were not run again. Versions, counts and image hashes are in `results/recheck_2026-12-29.json`.
 
 Full write-up (Japanese): <https://ai-media.co.jp/ocr-benchmark/>. Made by ALLFORCES Inc., which publishes that article; none of the measured tools' developers sponsored or requested this work.
 

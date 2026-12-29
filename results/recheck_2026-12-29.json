@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-29",
+ "what": "The CPU tools run again on the images in data/, compared with the November 2026 output in out/",
+ "images_sha256": {
+  "chumon_a_h.png": "af6f90e404276c8eb85fa833d5c41f2abb90d0cea75d0c74739b423582329864",
+  "chumon_a_s.jpg": "359672127b23e22215809f71678d14059c7049bb29f947e914140c274e16a81c",
+  "chumon_a_v.png": "491999b8d6be2e768b2c78864340583943901a33ce06c1c5298a9754c94e40df",
+  "chumon_b_h.png": "04ff8a3455d59c9cb67deb24bbf9ad0819e75ac838404f2fe5eb6de8fa25ac5c",
+  "chumon_b_s.jpg": "d80dbe1a4a26ec0a975d91e05ea48d5ba7bf6d3a473a1c4248275a059b3fdaeb",
+  "chumon_b_v.png": "b586742e412aecba7fe2d798c45b211d3cb7d1d4792f063baf898bfa44d73bb6",
+  "kokoro_a_h.png": "96a997239ded91f4dc2e4398463b2a4576b8b671fee5b2aac0dc44f6e2f8f378",
+  "kokoro_a_s.jpg": "fbd61c3eda449207e36bd78880799d08819ab73ff6f8e969b05f28b1aef4c21d",
+  "kokoro_a_v.png": "d6c6d5dfbcba8b9af303f3d290ea35ac02782b859ba397000e5e42976d59574e",
+  "kokoro_b_h.png": "98e3da01bf66431cfd3c5235784d6d127b321605b38a60b6dc43f887a304c529",
+  "kokoro_b_s.jpg": "590bf5c81f6885c3d76fc43bb277cf81a52882de8108cabb231ed793bee905ef",
+  "kokoro_b_v.png": "6115134123fd6ef156731abe207309d3eb77ba83cf2e524ae804389eac038109",
+  "merosu_a_h.png": "2d692256f0c32cd1cdc0d90e79c4e1547a5ecf21edc2966ec15f7fdee5c7626e",
+  "merosu_a_s.jpg": "b0409064c72d7ec37051330e5557d881b4790a8cc5c9d77f25b3c59f9d14eaff",
+  "merosu_a_v.png": "8285ebc159800d43cc8e9acf6a5ba79a65d73bcab06e11099f37cf3485fb3e7d",
+  "merosu_b_h.png": "92d2b01a1d809e11da64512fea76313ccf210cc7257534ff4719ab0bea278281",
+  "merosu_b_s.jpg": "0db7c2d1b84c0e474633dd99bd7f39676fe626628aa43304781550e0885a09f8",
+  "merosu_b_v.png": "7ebedeb0dc0aafdc02fcc58164e1701db7ffd11f8716beb18a86c1c3a52998c2",
+  "rashomon_a_h.png": "6b397d65c55f60338faa77562b2c02ea37c3cf13789b28ebd4b17c5d5604565b",
+  "rashomon_a_s.jpg": "1872ca99c01e34b2914c186b90b37f9ab67ea3c9795e93265ca31f80cddd5287",
+  "rashomon_a_v.png": "89583284978a53ecfb4efdff1df1bd2016fda82d217c84352020740d57868059",
+  "rashomon_b_h.png": "4a97a0fd568eb622a06ea0e0943f808db81aa8e330294cded010656cea3d33f0",
+  "rashomon_b_s.jpg": "020baf1d58032ecd82ed2b056ca8dd691c5aaa1811d821d985cd3d8204fae94d",
+  "rashomon_b_v.png": "123075732c7ec41ff5c1036a4ee49a23b30d329accf93bf78e63eef209afc4bd",
+  "sangetsuki_a_h.png": "06ecdb192ea9055d956478c08e073e99710ae9ee8cd4c4b3f92640c37e505881",
+  "sangetsuki_a_s.jpg": "17802f6c5e24e94e883626d29cab61da713341911ae6512757bb683fa13c52cb",
+  "sangetsuki_a_v.png": "01d79178764b12dc6fbd380f7fa911686de5c3d49fd2117357de437d32a493b1",
+  "sangetsuki_b_h.png": "b732653325ce58f9404a9e0df9e94c30dcf110547a9745a9b2b4557484998f9e",
+  "sangetsuki_b_s.jpg": "b96bf0354fa5b14111d0b2fcb8b37aec93d9b05dacb42c58ec2de46b98b556f6",
+  "sangetsuki_b_v.png": "83938c91caccfcb58385f2f44e163c73219c548744ba2245b417f61b7d06e014",
+  "takasebune_a_h.png": "61e7ae1806048334f53cd6ccdb566df9d3392f5ea35a667cc5b3eea9f3f53b2b",
+  "takasebune_a_s.jpg": "70c25191c5199585c940bfc4c1c1dd82a0fd50261239045b1497722c34ba6a1e",
+  "takasebune_a_v.png": "6f87067a43428e3f469f10001771f1718bae4ec54917d78ac90405acc6261e61",
+  "takasebune_b_h.png": "5d04da27c1eaf31d886ecb3a1d524edef4092f525fd18f3fffee8d2d4ca00ccf",
+  "takasebune_b_s.jpg": "afef0a4370b7092a1329cda51128193ae5fce843b01ca78c9450004da256126f",
+  "takasebune_b_v.png": "8bc3439e9a6b2a917e7be61db0b916fa212a7dafc20991e41da99329862d1c36"
+ },
+ "versions": {
+  "tesseract": "5.5.0 (tessdata_best jpn, jpn_vert)",
+  "easyocr": "1.7.2 (torch 2.15.0+cpu)",
+  "paddleocr": "3.7.0 (paddlepaddle 3.3.1, PP-OCRv5_server det and rec)",
+  "ndlocr": "NDLOCR-Lite df90b226 (onnxruntime 1.31.1)"
+ },
+ "output_files": {
+  "tesseract": {
+   "compared": 72,
+   "byte_identical": 72
+  },
+  "easyocr": {
+   "compared": 72,
+   "byte_identical": 72
+  },
+  "paddleocr": {
+   "compared": 72,
+   "byte_identical": 72
+  },
+  "paddleocr_rtl": {
+   "compared": 72,
+   "byte_identical": 72
+  },
+  "ndlocr": {
+   "compared": 72,
+   "byte_identical": 72
+  }
+ },
+ "not_rerun": "tesseract_psm5 and the vision-language models (vlm_*)",
+ "shift_test": {
+  "what": "12 vertical pages with every text column moved by 1-2 px (scripts/shift_test.py), one run; files whose text differs from out/run1",
+  "tesseract": {
+   "compared": 12,
+   "changed": 6
+  },
+  "easyocr": {
+   "compared": 12,
+   "changed": 12
+  }
+ }
+}

@@ -149,6 +149,6 @@
  },
  "paddleocr": "3.7.0",
  "paddlepaddle": "3.3.1",
- "model": "PP-OCRv5 (lang=japan, mobile det/rec as the pipeline default)",
+ "model": "PP-OCRv5 (lang=japan, PP-OCRv5_server det and rec, the pipeline default)",
  "model_loaded": true
 }
